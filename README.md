@@ -1,13 +1,13 @@
-👨‍💻 Information Science & Engineering Undergraduate 📚
+👨‍💻 Information Science & Engineering Graduated 📚
 
 🌟 Passionate about Code, Tech, and Continuous Learning 🚀
 
 👋 Hi, I'm Sumanth Anagadi!
 
-🎓 I'm currently pursuing my Bachelor's degree in Information Science and Engineering at Visvesvaraya Technological University. I have a deep-rooted passion for technology and a strong desire to make a positive impact through software development.
+🎓 Graduated from Visvesvaraya Technological University. I have a deep-rooted passion for technology and a strong desire to make a positive impact through software development.
 
 🚀 My Journey:
-- 💼 I'm an aspiring software engineer, constantly working on exciting projects and honing my coding skills.
+- 💼 I'm a Software engineer, constantly working on exciting projects and honing my coding skills.
 - 🔬 I love exploring the latest trends in tech.
 - 💡 I thrive on solving real-world problems through innovative and efficient solutions.
 
