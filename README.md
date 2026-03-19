@@ -1,28 +1,57 @@
-👨‍💻 Information Science & Engineering Graduated 📚
+👨‍💻 Data Engineering | Python | SQL | Azure (Learning & Building)
 
-🌟 Passionate about Code, Tech, and Continuous Learning 🚀
+👋 Hi, I'm Sumanth Angadi
 
-👋 Hi, I'm Sumanth Anagadi!
+🎓 Information Science Graduate from Visvesvaraya Technological University  
+💼 Data/BI Engineer @ TCS (Client-facing experience)
 
-🎓 Graduated from Visvesvaraya Technological University. I have a deep-rooted passion for technology and a strong desire to make a positive impact through software development.
+---
 
-🚀 My Journey:
-- 💼 I'm a Software engineer, constantly working on exciting projects and honing my coding skills.
-- 🔬 I love exploring the latest trends in tech.
-- 💡 I thrive on solving real-world problems through innovative and efficient solutions.
+🚀 What I’m Focused On
 
-💻 What I Do:
-- 🌐 I enjoy working on web development, building responsive and user-friendly websites.
-- 🔒 I'm interested in tech-trends and keeping the digital world secure.
+I am currently building strong expertise in **Data Engineering**, with hands-on work in:
 
-🌟 Why You Should Connect:
-- 🤝 I'm always looking to collaborate on interesting projects.
-- 📚 I love to learn and share knowledge with others.
-- 🌐 Let's connect and make the tech world a better place together!
+- 🐍 Python for data processing & automation
+- 🗄️ SQL for data modeling and transformations
+- 🔄 ETL pipeline development (Excel → MSSQL → PowerBI)
+- 📊 Power BI for business insights
+- ☁️ Exploring Azure Data Services (ADF, PostgreSQL, Data Pipelines)
+
+---
+
+🛠️ What I’m Working On
+
+- Automating data pipelines using Python 
+- Optimizing data flow from on-prem (NAS) to databases
+- Preparing for Azure Data Engineering roles
+- Strengthening problem-solving & real-world project building
+
+---
+
+💡 What Sets Me Apart
+
+- I focus on **practical, production-level problems**, not just tutorials
+- Experience working with **real client data pipelines**
+- Strong intent to move into **Data Engineering & Analytics roles**
+
+---
+
+📈 Current Goals
+
+- Master ETL & Data Pipeline Design
+- Build end-to-end Azure Data Engineering projects
+
+---
+
+🤝 Let’s Connect
+
+📧 Email: angadisumanth10@gmail.com  
+🔗 LinkedIn: https://www.linkedin.com/in/sumanth-angadi-958aa91b6/  
+
+---
 
 📫 Get in Touch:
 - 📧 Email: angadisumanth10@gmail.com
 - 🔗 LinkedIn: https://www.linkedin.com/in/sumanth-angadi-958aa91b6/
-- 🐦 Twitter: https://twitter.com/angadi_sumanth?lang=en
 
 Let's code, innovate, and make the digital realm a better place! 🚀
