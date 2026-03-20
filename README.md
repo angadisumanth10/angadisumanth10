@@ -101,7 +101,7 @@ Supported dtypes for `change_dtype`: `int`, `float`, `str`, `bool`
 |----------|---------|-------------|
 | `UPLOAD_FOLDER` | `uploads/` | Directory for temporary uploads |
 | `MAX_CONTENT_LENGTH` | `16 MB` | Max upload size |
-| `secret_key` | *(change this!)* | Flask session secret |
+| `secret_key` |  | Flask session secret |
 
 Set via environment variables or edit `app/__init__.py` before deploying.
 
