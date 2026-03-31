@@ -3,7 +3,7 @@
 👋 Hi, I'm Sumanth Angadi
 
 🎓 Information Science Graduate from Visvesvaraya Technological University  
-💼 Data/BI Engineer @ TCS (Client-facing experience)
+💼 Junior Azure Data Engineer @ TCS (Client-facing experience)
 
 ---
 
