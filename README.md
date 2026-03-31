@@ -32,7 +32,7 @@ I am currently building strong expertise in **Data Engineering**, with hands-on 
 
 - I focus on **practical, production-level problems**, not just tutorials
 - Experience working with **real client data pipelines**
-- Strong intent to move into **Data Engineering & Analytics roles**
+- Strong intent to be in **Data Engineering & Analytics roles**
 
 ---
 
